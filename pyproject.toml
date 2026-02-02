@@ -1,5 +1,5 @@
 [project]
-name = "crowdsec-local-mcp"
+name = "iflow-mcp_crowdsecurity_crowdsec-local-mcp"
 dynamic = ["version"]
 description = "An MCP exposing prompts and tools to help users write WAF rules, scenarios etc."
 readme = "README.md"
